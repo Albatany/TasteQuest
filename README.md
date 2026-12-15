@@ -1,4 +1,5 @@
-# TasteQuest v3
+# <img width="2400" height="570" alt="tastequest-logo-dark" src="https://github.com/user-attachments/assets/0dc727aa-fd8c-404e-bf6c-7ef07e218a77" />
+
 
 **HMIF UNJA × FST MARKET DAY 2026: PLAY. EXPLORE. RATE.**
 
